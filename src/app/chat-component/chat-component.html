@@ -1,0 +1,14 @@
+@for (m of chat.messages(); track $index){
+
+    <div>
+        <div>
+            {{m.role==='user'? 'Te': 'Gemini'}}
+        </div>
+        <div>
+            {{m.text}}
+        </div>
+    </div>
+}
+
+<textarea [(ngModel)]="text"></textarea>
+<button (click)="send()">Send</button>   
